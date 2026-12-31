@@ -1,6 +1,6 @@
 # Bài 4: Ghi chú test bao quanh src/pricing.js
 
-- Họ tên: ...
+- Họ tên: Nguyễn Sơn Minh
 - Lớp: CNTT1
 
 Mức AI: AI-0 (tự hỏi mã bằng `node -e`, tự viết test, không hỏi agent).
